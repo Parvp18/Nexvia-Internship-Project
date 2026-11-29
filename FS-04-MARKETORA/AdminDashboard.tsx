@@ -1,7 +1,7 @@
 import { ArrowRight, Check, CircleAlert, Users } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { MetricGrid, Panel, SalesChart } from '../components/WorkspacePrimitives'
-import { formatINR } from '../lib/format'
+import { MetricGrid, Panel, SalesChart } from './WorkspacePrimitives'
+import { formatINR } from './format'
 
 export function AdminDashboard() {
   const metrics = [{ label: 'GMV', value: '₹18,42,680', change: '+22.6% vs last month' }, { label: 'Platform revenue', value: '₹1,84,268', change: '10% commission earned' }, { label: 'Customers', value: '12,480', change: '+648 this month' }, { label: 'Pending approvals', value: '08', change: '3 new today', tone: 'warning' as const }]

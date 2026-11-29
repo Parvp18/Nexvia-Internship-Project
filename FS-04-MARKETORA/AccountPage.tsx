@@ -1,8 +1,8 @@
 import { ArrowRight, Heart, LogOut, MapPin, Package } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { products } from '../data/catalog'
-import { formatINR } from '../lib/format'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import { products } from './catalog'
+import { formatINR } from './format'
+import { useMarketoraStore } from './useMarketoraStore'
 
 export function AccountPage() {
   const user = useMarketoraStore((state) => state.user)

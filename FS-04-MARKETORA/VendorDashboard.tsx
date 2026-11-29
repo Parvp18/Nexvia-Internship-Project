@@ -1,7 +1,7 @@
 import { ArrowRight, BarChart3, Plus, WalletCards } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { MetricGrid, OrderStatus, Panel, SalesChart } from '../components/WorkspacePrimitives'
-import { formatINR } from '../lib/format'
+import { MetricGrid, OrderStatus, Panel, SalesChart } from './WorkspacePrimitives'
+import { formatINR } from './format'
 
 export function VendorDashboard() {
   const metrics = [{ label: 'Gross sales', value: '₹2,48,640', change: '+18.4% vs last month' }, { label: 'Available earnings', value: '₹1,94,280', change: 'After ₹27,960 commission' }, { label: 'Pending orders', value: '14', change: '5 need your attention', tone: 'warning' as const }, { label: 'Products live', value: '24', change: '+3 this month' }]

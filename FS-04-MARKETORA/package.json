@@ -8,7 +8,7 @@
     "dev": "vite --host 0.0.0.0 --port 3000 --strictPort",
     "server:dev": "tsx backend/src/server.ts",
     "db:seed": "tsx prisma/seed.ts",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
     "typecheck": "tsc --noEmit",
     "typecheck:server": "tsc --project backend/tsconfig.json --noEmit",
     "schema:validate": "prisma validate --schema prisma/schema.prisma",

@@ -1,7 +1,7 @@
 import { ArrowRight, ChevronRight, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { categories, products, vendors } from '../data/catalog'
-import { ProductCard } from '../components/ProductCard'
+import { categories, products, vendors } from './catalog'
+import { ProductCard } from './ProductCard'
 
 export function HomePage() {
   const featured = products.filter((product) => product.featured).slice(0, 4)

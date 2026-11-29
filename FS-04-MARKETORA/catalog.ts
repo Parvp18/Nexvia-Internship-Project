@@ -1,4 +1,4 @@
-import type { Category, Product, Vendor } from '../types/domain'
+import type { Category, Product, Vendor } from './domain'
 
 export const categories: Category[] = [
   {

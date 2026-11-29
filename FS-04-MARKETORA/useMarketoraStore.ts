@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import type { CartLine, Role, User } from '../types/domain'
+import type { CartLine, Role, User } from './domain'
 
 type MarketoraState = {
   cart: CartLine[]

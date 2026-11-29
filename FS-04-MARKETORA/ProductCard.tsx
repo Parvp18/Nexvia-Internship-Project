@@ -1,8 +1,8 @@
 import { Heart, Plus, Star } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import type { Product } from '../types/domain'
-import { discountPercent, formatINR } from '../lib/format'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import type { Product } from './domain'
+import { discountPercent, formatINR } from './format'
+import { useMarketoraStore } from './useMarketoraStore'
 
 export function ProductCard({ product }: { product: Product }) {
   const wishlist = useMarketoraStore((state) => state.wishlist)

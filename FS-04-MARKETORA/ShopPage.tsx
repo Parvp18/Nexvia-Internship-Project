@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import { ChevronDown, Search } from 'lucide-react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
-import { categories, products } from '../data/catalog'
-import { ProductCard } from '../components/ProductCard'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import { categories, products } from './catalog'
+import { ProductCard } from './ProductCard'
+import { useMarketoraStore } from './useMarketoraStore'
 
 export function ShopPage({ wishlistOnly = false }: { wishlistOnly?: boolean }) {
   const { slug } = useParams()

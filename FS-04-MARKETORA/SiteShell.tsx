@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { Heart, Menu, Search, ShoppingBag, UserRound, X } from 'lucide-react'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import { useMarketoraStore } from './useMarketoraStore'
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false)

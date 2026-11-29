@@ -1,5 +1,5 @@
 import { ArrowUpRight, CheckCircle2, Clock3, Package, WalletCards } from 'lucide-react'
-import type { Metric } from '../types/domain'
+import type { Metric } from './domain'
 
 export function MetricGrid({ metrics }: { metrics: Metric[] }) {
   return <div className="metric-grid">{metrics.map((metric) => <div className="metric-card" key={metric.label}><p>{metric.label}</p><strong>{metric.value}</strong><span className={metric.tone === 'warning' ? 'muted' : ''}>{metric.change}</span></div>)}</div>

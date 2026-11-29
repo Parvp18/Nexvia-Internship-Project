@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import { ArrowLeft, ArrowRight, Heart, Minus, Plus, Star } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
-import { getProduct, products } from '../data/catalog'
-import { ProductCard } from '../components/ProductCard'
-import { discountPercent, formatINR } from '../lib/format'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import { getProduct, products } from './catalog'
+import { ProductCard } from './ProductCard'
+import { discountPercent, formatINR } from './format'
+import { useMarketoraStore } from './useMarketoraStore'
 
 export function ProductPage() {
   const { slug = '' } = useParams()

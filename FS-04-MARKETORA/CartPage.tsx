@@ -1,8 +1,8 @@
 import { ArrowRight, Minus, Plus, ShieldCheck, Trash2 } from 'lucide-react'
 import { Link, useNavigate } from 'react-router-dom'
-import { getProductById } from '../data/catalog'
-import { formatINR } from '../lib/format'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import { getProductById } from './catalog'
+import { formatINR } from './format'
+import { useMarketoraStore } from './useMarketoraStore'
 
 export function CartPage({ checkout = false }: { checkout?: boolean }) {
   const navigate = useNavigate()

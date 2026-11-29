@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { loginSchema, registerSchema } from '../lib/schemas'
-import { useMarketoraStore } from '../stores/useMarketoraStore'
+import { loginSchema, registerSchema } from './schemas'
+import { useMarketoraStore } from './useMarketoraStore'
 
 type AuthValues = { name?: string; email: string; password: string }
 
