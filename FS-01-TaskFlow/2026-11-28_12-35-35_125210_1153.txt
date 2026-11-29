@@ -1,0 +1,28 @@
+# Terminal Full Output
+# Terminal: taskflow-prod-audit
+# Command: set -e
+fuser -k 3100/tcp 2>/dev/null || true
+PORT=3101 NODE_ENV=production ALLOW_DEMO_API=false node dist-server/server/index.js >/tmp/taskflow-prod-audit-clean.log 2>&1 & pid=$!
+trap 'kill $pid 2>/dev/null || true' EXIT
+for i in $(seq 1 20); do curl -fsS http://127.0.0.1:3101/health >/dev/null && break || sleep .25; done
+printf 'health '; curl -sS -o /tmp/health-response -w '%{http_code}\n' http://127.0.0.1:3101/health
+printf 'api-overview '; curl -sS -o /tmp/api-response -w '%{http_code}\n' http://127.0.0.1:3101/api/overview
+cat /tmp/api-response
+# PID: 1153
+# Timestamp: 2026-11-28_12-35-35.125210
+# Original Length: 4768 characters
+# ----------------------------------------
+
+[32mubuntu@sandbox:~/taskflow$ [0mset -e
+fuser -k 3100/tcp 2>/dev/null || true
+PORT=3101 NODE_ENV=production ALLOW_DEMO_API=false node dist-server/server/index.js >/tmp/taskflow-prod-audit-clean.log 2>&1 & pid=$!
+trap 'kill $pid 2>/dev/null || true' EXIT
+for i in $(seq 1 20); do curl -fsS http://127.0.0.1:3101/health >/dev/null && break || sleep .25; done
+printf 'health '; curl -sS -o /tmp/health-response -w '%{http_code}\n' http://127.0.0.1:3101/health
+printf 'api-overview '; curl -sS -o /tmp/api-response -w '%{http_code}\n' http://127.0.0.1:3101/api/overview
+cat /tmp/api-response
+  6094[1] 19573
+health 200
+api-overview 200
+{"organization":{"id":"org-orbit","name":"Orbit Labs","plan":"Pro workspace"},"member":{"id":"u-parv","name":"Parv Patel","initials":"PP","role":"Owner","color":"#A49BFF","online":true},"projects":[{"id":"p-nova","key":"NOVA","name":"Nova launch","description":"Coordinate the public release and onboarding loop.","status":"On track","progress":72,"issueCount":18,"dueLabel":"Due Mar 28","lead":{"id":"u-maya","name":"Maya Chen","initials":"MC","role":"Product","color":"#68D6B0","online":true},"accent":"#A49BFF"},{"id":"p-mobile","key":"MOB","name":"Mobile refresh","description":"A calmer, faster mobile experience for daily planning.","status":"At risk","progress":46,"issueCount":27,"dueLabel":"Due Apr 12","lead":{"id":"u-sara","name":"Sara Kim","initials":"SK","role":"Design","color":"#E87B86","online":true},"accent":"#68D6B0"},{"id":"p-insights","key":"INS","name":"Signal insights","description":"Make team health visible without adding reporting overhead.","status":"On track","progress":31,"issueCount":11,"dueLabel":"Due May 02","lead":{"id":"u-jon","name":"Jon Bell","initials":"JB","role":"Engineering","color":"#E9B86A","online":false},"accent":"#E9B86A"}],"issues":[{"id":"i-1042","identifier":"NOVA-1042","title":"Tighten the first-run workspace tour","status":"progress","priority":"high","type":"feature","projectKey":"NOVA","projectName":"Nova launch","assignee":{"id":"u-parv","name":"Parv Patel","initials":"PP","role":"Owner","color":"#A49BFF","online":true},"dueLabel":"Today","labels":["onboarding","ux"],"storyPoints":5,"updatedLabel":"18 min ago","description":"Reduce the first-run tour to the three moments that make the product immediately useful."},{"id":"i-1038","identifier":"NOVA-1038","title":"Instrument invite acceptance rate","status":"review","priority":"medium","type":"improvement","projectKey":"NOVA","projectName":"Nova launch","assignee":{"id":"u-maya","name":"Maya Chen","initials":"MC","role":"Product","color":"#68D6B0","online":true},"dueLabel":"Tomorrow","labels":["analytics"],"storyPoints":3,"updatedLabel":"42 min ago","description":"Add a clean event chain from invite sent through workspace activation."},{"id":"i-1029","identifier":"MOB-1029","title":"Fix keyboard offset on issue drawer","status":"todo","priority":"urgent","type":"bug","projectKey":"MOB","projectName":"Mobile refresh","assignee":{"id":"u-sara","name":"Sara Kim","initials":"SK","role":"Design","color":"#E87B86","online":true},"dueLabel":"Mar 22","labels":["ios","bug"],"storyPoints":2,"updatedLabel":"1 hr ago","description":"The drawer sits underneath the keyboard on smaller viewports when editing a title."},{"id":"i-1017","identifier":"INS-1017","title":"Define a useful cycle-time baseline","status":"backlog","priority":"low","type":"task","projectKey":"INS","projectName":"Signal insights","assignee":{"id":"u-eli","name":"Eli Turner","initials":"ET","role":"Engineering","color":"#79B8FF","online":false},"labels":["research"],"storyPoints":3,"updatedLabel":"Yesterday","description":"Align on the baseline window and how we show uncertainty in the report."},{"id":"i-1004","identifier":"NOVA-1004","title":"Ship release notes template","status":"done","priority":"medium","type":"feature","projectKey":"NOVA","projectName":"Nova launch","assignee":{"id":"u-jon","name":"Jon Bell","initials":"JB","role":"Engineering","color":"#E9B86A","online":false},"labels":["content"],"storyPoints":2,"updatedLabel":"Yesterday","description":"Create a reusable release note structure for launch and maintenance updates."},{"id":"i-997","identifier":"MOB-997","title":"Audit empty state copy","status":"done","priority":"low","type":"improvement","projectKey":"MOB","projectName":"Mobile refresh","assignee":{"id":"u-maya","name":"Maya Chen","initials":"MC","role":"Product","color":"#68D6B0","online":true},"labels":["copy"],"storyPoints":1,"updatedLabel":"2 days ago","description":"Make empty states direct and actionable across the mobile surfaces."}],"activity":[{"id":"a1","actor":{"id":"u-maya","name":"Maya Chen","initials":"MC","role":"Product","color":"#68D6B0","
+[32mubuntu@sandbox:~/taskflow$ [0m

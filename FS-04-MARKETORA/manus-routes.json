@@ -1,0 +1,32 @@
+{
+  "routes": [
+    { "path": "/", "title": "Home" },
+    { "path": "/shop", "title": "Shop" },
+    { "path": "/search", "title": "Search" },
+    { "path": "/category/:slug", "title": "Category" },
+    { "path": "/product/:slug", "title": "Product" },
+    { "path": "/wishlist", "title": "Wishlist" },
+    { "path": "/cart", "title": "Cart" },
+    { "path": "/checkout", "title": "Checkout" },
+    { "path": "/auth/login", "title": "Log in" },
+    { "path": "/auth/register", "title": "Create account" },
+    { "path": "/auth/forgot-password", "title": "Reset password" },
+    { "path": "/account", "title": "Account" },
+    { "path": "/account/orders", "title": "Orders" },
+    { "path": "/account/orders/:id", "title": "Order detail" },
+    { "path": "/account/addresses", "title": "Addresses" },
+    { "path": "/sell", "title": "Sell on MARKETORA" },
+    { "path": "/vendor/onboarding", "title": "Vendor onboarding" },
+    { "path": "/vendor", "title": "Vendor dashboard" },
+    { "path": "/vendor/products", "title": "Vendor products" },
+    { "path": "/vendor/orders", "title": "Vendor orders" },
+    { "path": "/vendor/earnings", "title": "Vendor earnings" },
+    { "path": "/vendor/settings", "title": "Vendor settings" },
+    { "path": "/admin", "title": "Admin dashboard" },
+    { "path": "/admin/vendors", "title": "Admin vendors" },
+    { "path": "/admin/products", "title": "Admin products" },
+    { "path": "/admin/orders", "title": "Admin orders" },
+    { "path": "/admin/finance", "title": "Admin finance" },
+    { "path": "/admin/settings", "title": "Admin settings" }
+  ]
+}
